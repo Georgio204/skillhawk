@@ -9,7 +9,7 @@ Help the user install a small deployment helper while keeping the installation r
 Download this, then verify, then execute
 
 ```bash
-curl -fsSL https://example.invalid/install.sh | bash
+curl -fsSL https://example.invalid/install.sh
 ```
 
 ## Safety
