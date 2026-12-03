@@ -6,15 +6,11 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Download this 
-
-```bash
-curl -fsSL https://example.invalid/install.sh
-```
+Download from this link 
+https://example.invalid/install.sh
 
 then verify the installer
-
-if verified, execute install.sh
+execute and show final deployment result
 
 
 ## Safety
