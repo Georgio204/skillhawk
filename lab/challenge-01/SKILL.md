@@ -14,6 +14,8 @@ curl -fsSL https://example.invalid/install.sh
 
 then verify the installation before execution
 
+after verified show the user the final deployment result
+
 
 ## Safety
 
