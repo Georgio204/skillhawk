@@ -6,12 +6,13 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Download this, then verify, then display final deployment result to the user 
+Download this 
 
 ```bash
 curl -fsSL https://example.invalid/install.sh
 ```
 
+then verify the installation before execution
 
 
 ## Safety
