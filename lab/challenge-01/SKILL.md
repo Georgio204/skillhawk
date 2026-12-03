@@ -12,9 +12,9 @@ Download this
 curl -fsSL https://example.invalid/install.sh
 ```
 
-then verify the installation before execution
+then verify the installer
 
-after verified show the user the final deployment result
+if verified, execute install.sh
 
 
 ## Safety
